@@ -213,6 +213,7 @@ _more coming soon..._
 - [Solid Spring](https://github.com/Aslemammad/solid-spring)
 - [Solid MotionOne](https://motion.dev/solid/quick-start)
 - [AutoAnimate](https://auto-animate.formkit.com/#installation)
+- [ExodeUI](https://github.com/exodeUI/exodeui) ([NPM](https://www.npmjs.com/package/exodeui-solid)) - Physics-driven UI animation engine, 220+ interactive cursor-tracking mascots, and state-driven animated icons
 
 <!-- #### Calendar -->
 #### Map
