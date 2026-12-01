@@ -217,6 +217,7 @@ _more coming soon..._
 <!-- #### Calendar -->
 #### Map
 - [Solid MapGL](https://github.com/GIShub4/solid-map-gl)
+- [maplibre-solidjs](https://github.com/BenjaminLucier/maplibre-solidjs) ([Docs](https://benjaminlucier.github.io/maplibre-solidjs/)) - SolidJS 2 components for MapLibre GL JS: maps, sources, layers, markers and popups.
 <!-- #### Audio / Video -->
 #### Markdown
 - [Solid Markdown](https://github.com/andi23rosca/solid-markdown) - Render Markdown as Solid components
