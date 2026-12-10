@@ -321,6 +321,8 @@ _more coming soon..._
 - [Mystic UI](https://mystic-ui.vercel.app/) - Cool and beautiful animated components, crafted with Tailwind / PandaCSS and Motion One. Unofficial port of Magic UI for Solid.
 - [FlyonUI](https://flyonui.com/) - FlyonUI with SolidJS and Tailwind CSS to create a modern, responsive UI, simplifying your development workflow with ease.
 
+- [ew-solid-ui](https://github.com/eveningwater/ew-solid-ui) ([Docs](https://eveningwater.github.io/ew-solid-ui/)) - 90 accessible components, ProComponents, charts, a token-driven theme system (6 themes, light/dark/system/custom), on-demand CSS and a CLI with four templates.
+
 ### Authentication & Authorization
 
 - [msal-community-solid](https://github.com/saraelsa/msal-community-solid) ([NPM](https://www.npmjs.com/package/msal-community-solid)) - Authentication library for SolidJS SPAs based on the Microsoft Identity Platform
