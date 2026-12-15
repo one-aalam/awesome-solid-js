@@ -256,6 +256,7 @@ _more coming soon..._
 
 #### Misc
 - [Solid Readotron](https://github.com/untemps/solid-readotron) ([NPM](https://www.npmjs.com/package/@untemps/solid-readotron))
+- [qrdx](https://github.com/qrdxinc/qrdx/tree/main/packages/qrdx) ([NPM](https://www.npmjs.com/package/qrdx)) - Styled QR code components for SolidJS (`qrdx/solid`) with dot and eye patterns, gradients, logos and frames, drawn as SVG and rendered on the server.
 
 ### Form
 - [Felte](https://github.com/pablo-abc/felte)
