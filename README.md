@@ -151,6 +151,7 @@ Ryan's in-depth streams on all things Solid & reactivity
 - [Codeimage.dev](https://github.com/riccardoperra/codeimage) - Create elegant screenshots of your source code. Built with SolidJS
 - [Bloki.app](https://github.com/MrFoxPro/bloki) - Blocks-based collaborative editor
 - [Tura](https://github.com/Tura-AI/tura) - Tura is a local, open-source coding agent for developers who are tired of vague skill claims, token-saving extensions with no evidence, and agents that change a repository before understanding it. Its desktop GUI is built with SolidJS.
+- [Gitsu](https://github.com/jrmy-dev/gitsu) - Free, open source desktop Git client with a commit graph, interactive rebase and a merge tool. Its UI is built with SolidJS and Tauri.
 _more coming soon..._
 
 <!-- ### Commercial Products
