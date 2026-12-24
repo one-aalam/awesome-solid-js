@@ -382,6 +382,7 @@ Re-usable behavioral code (like React hooks, or Vue composables for SolidJS)
 - [Solid Command Palette](https://github.com/itaditya/solid-command-palette) - UI Library for Command Palette in SolidJS webapps
 - [React2Solid](https://github.com/rrjanbiah/react2solid)
 - [Solid Keep-Alive](https://www.npmjs.com/package/solid-keep-alive) - Keep you components alive even after parent's unmounts, saving signals and DOM elements in cache to reuse them.
+- [plandalf-solid](https://github.com/plandalf/plandalf-solid) - Buy button, in-page checkout and deadline timer components for Solid and SolidStart. Needs a Plandalf account.
 
 
 _more coming soon..._
