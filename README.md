@@ -256,6 +256,7 @@ _more coming soon..._
 
 #### Misc
 - [Solid Readotron](https://github.com/untemps/solid-readotron) ([NPM](https://www.npmjs.com/package/@untemps/solid-readotron))
+- [Solid Nano Pay](https://github.com/dhyabi2/solid-nano-pay) - Checkout component for Nano (XNO) payments: a `nano:` wallet link and QR code for the exact amount, and an `onPaid` callback once the send is confirmed on the ledger.
 
 ### Form
 - [Felte](https://github.com/pablo-abc/felte)
