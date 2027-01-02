@@ -155,6 +155,7 @@ _more coming soon..._
 
 <!-- ### Commercial Products
 - _Coming Soon__ -->
+- [Cadence](https://github.com/KJdotIO/cadence) - Free, open-source YouTube Music desktop client for Apple silicon Macs. Built with SolidJS.
 
 ### Apps/Websites
 - [Made in Solid](https://github.com/solidjs-community/made-in-solid#readme) - SolidJS Portfolio — What have people built with it?
